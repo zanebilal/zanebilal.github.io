@@ -24,10 +24,10 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://zanebilal.github.io"
+url: "https://0xSpooka.github.io"
 
 github:
-  username: Zanebilal # change to your GitHub username
+  username: 0xSpooka # change to your GitHub username
 
 twitter:
   username: __zane_bilal__ # change to your Twitter username
